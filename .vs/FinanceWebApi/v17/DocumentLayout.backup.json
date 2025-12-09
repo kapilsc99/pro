@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AA42BCD-83E6-4EAA-B4FD-C710C5DF622A}|FinanceWebApi\\FinanceWebApi.csproj|c:\\users\\chhap\\source\\repos\\financewebapi\\financewebapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AA42BCD-83E6-4EAA-B4FD-C710C5DF622A}|FinanceWebApi\\FinanceWebApi.csproj|solutionrelative:financewebapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AA42BCD-83E6-4EAA-B4FD-C710C5DF622A}|FinanceWebApi\\FinanceWebApi.csproj|c:\\users\\chhap\\source\\repos\\financewebapi\\financewebapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AA42BCD-83E6-4EAA-B4FD-C710C5DF622A}|FinanceWebApi\\FinanceWebApi.csproj|solutionrelative:financewebapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AA42BCD-83E6-4EAA-B4FD-C710C5DF622A}|FinanceWebApi\\FinanceWebApi.csproj|c:\\users\\chhap\\source\\repos\\financewebapi\\financewebapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AA42BCD-83E6-4EAA-B4FD-C710C5DF622A}|FinanceWebApi\\FinanceWebApi.csproj|solutionrelative:financewebapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AA42BCD-83E6-4EAA-B4FD-C710C5DF622A}|FinanceWebApi\\FinanceWebApi.csproj|c:\\users\\chhap\\source\\repos\\financewebapi\\financewebapi\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AA42BCD-83E6-4EAA-B4FD-C710C5DF622A}|FinanceWebApi\\FinanceWebApi.csproj|solutionrelative:financewebapi\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\FinanceWebApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "FinanceWebApi\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\FinanceWebApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "FinanceWebApi\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:45:48.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\FinanceWebApi\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "FinanceWebApi\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\FinanceWebApi\\Services\\ProductService.cs",
+              "RelativeToolTip": "FinanceWebApi\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:45:20.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\FinanceWebApi\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "FinanceWebApi\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\FinanceWebApi\\Services\\IProductService.cs",
+              "RelativeToolTip": "FinanceWebApi\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:44:05.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\FinanceWebApi\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "FinanceWebApi\\Models\\Products.cs",
+              "ToolTip": "C:\\Users\\chhap\\source\\repos\\FinanceWebApi\\FinanceWebApi\\Models\\Products.cs",
+              "RelativeToolTip": "FinanceWebApi\\Models\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T11:41:57.664Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1089,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
